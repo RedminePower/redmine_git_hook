@@ -98,7 +98,7 @@ Merge Request と Redmine のレビューチケットをリンクさせ、Merge 
 |Merge Request がマージされる|本機能で追加された指摘チケットをすべて終了する|
 
 
-これらの機能は、[Redmine Time Puncher](https://www.redmine-power.com/) と組み合わせることで、Git の Merge Request を利用したレビューをより快適にご利用いただけます。
+これらの機能は、[Redmine Studio](https://www.redmine-power.com/) と組み合わせることで、Git の Merge Request を利用したレビューをより快適にご利用いただけます。
 
 - レビューの開催や指摘をチケットとして記録することで Redmine を使った管理が容易になる
 - Merge Request にコメントしたタイミングが把握できることで工数入力をより正確かつ簡単に行える
@@ -137,11 +137,11 @@ Merge Request と Redmine のレビューチケットをリンクさせ、Merge 
 
      例）`refs #1234`
 
-   - RedmineTimePuncher を利用してレビューチケットを作成し、Merge Request の URL を設定する
+   - Redmine Studio を利用してレビューチケットを作成し、Merge Request の URL を設定する
 
-     1. RedmineTimePuncher の「レビュー」を選択する
+     1. Redmine Studio の「レビュー」を選択する
      1. 「設定」ダイアログを開き「Gitとの連携」にチェックを入れる
-     1. 「マージリクエストURL」に紐づけたい Merge Request の URL を設定し、レビューチケットを作成する
+     1. 「プルリクエストのURL」に紐づけたい Merge Request の URL を設定し、レビューチケットを作成する
 
 1. Merge Request でコメントを追加する
 
